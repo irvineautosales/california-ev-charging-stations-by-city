@@ -1,0 +1,92 @@
+zip,city,stations,public_stations,total_ports,level1_ports,level2_ports,dc_fast_ports,stations_with_dc_fast,stations_j1772,stations_ccs1,stations_nacs_tesla,stations_chademo,opened_2025_or_later,top_network
+90620,Buena Park,9,8,50,0,10,40,4,5,3,4,2,4,ChargePoint Network
+90621,Buena Park,12,12,68,0,23,45,7,6,6,1,2,3,ChargePoint Network
+90630,Cypress,57,57,105,0,93,12,3,55,3,0,2,11,ChargePoint Network
+90631,La Habra,12,12,21,0,17,4,3,9,3,0,2,4,ChargePoint Network
+90680,Stanton,9,9,31,0,6,25,4,5,4,1,3,3,ChargePoint Network
+90720,Cypress,3,3,19,0,3,16,1,2,0,1,0,2,ChargePoint Network
+90720,Los Alamitos,10,10,28,0,24,4,1,9,1,0,1,8,ChargePoint Network
+90740,Seal Beach,16,14,45,0,33,12,3,12,3,1,1,0,ChargePoint Network
+92602,Irvine,17,17,32,0,20,12,3,14,2,2,1,1,ChargePoint Network
+92603,Irvine,64,64,111,0,110,1,1,63,1,0,1,2,ChargePoint Network
+92603,Oceanside,1,1,1,0,1,0,0,1,0,0,0,1,ChargePoint Network
+92604,Irvine,27,27,82,0,46,36,3,24,0,3,0,23,ChargePoint Network
+92606,Irvine,22,20,68,0,64,4,3,20,3,0,2,3,ChargePoint Network
+92610,Foothill Ranch,4,3,30,0,27,3,1,3,1,1,0,2,Electrify America
+92610,Lake Forest,9,9,19,0,17,2,1,8,1,0,0,4,ChargePoint Network
+92612,Irvine,136,134,320,0,299,21,3,133,2,1,1,20,ChargePoint Network
+92614,Irvine,65,64,195,0,155,40,1,63,0,4,0,10,ChargePoint Network
+92617,Irvine,109,109,184,0,184,0,0,109,0,0,0,9,ChargePoint Network
+92618,Irvine,352,347,867,0,833,34,9,344,8,3,4,59,ChargePoint Network
+92620,Irvine,12,12,28,0,17,11,5,8,5,1,2,1,ChargePoint Network
+92624,Capistrano Beach,1,1,12,0,0,12,1,0,1,0,0,1,Electrify America
+92624,Dana Point,1,1,2,0,2,0,0,0,0,1,0,0,Tesla Destination
+92625,Corona Del Mar,1,1,2,0,2,0,0,0,0,1,0,0,Tesla Destination
+92625,Newport Beach,2,2,7,0,7,0,0,2,0,0,0,0,ChargePoint Network
+92626,Costa Mesa,105,103,281,0,220,61,12,90,9,9,7,11,ChargePoint Network
+92627,Costa Mesa,7,5,71,0,17,54,3,5,2,3,1,4,Non-Networked
+92629,Dana Point,12,12,24,0,24,0,0,10,0,11,0,10,ChargePoint Network
+92630,Lake Forest,24,23,104,0,62,42,3,20,2,5,0,3,ChargePoint Network
+92637,Laguna Woods,8,8,16,0,14,2,2,5,2,1,2,0,ChargePoint Network
+92646,Huntington Beach,3,3,26,0,16,10,2,1,2,0,1,2,Electrify America
+92647,Huntington Beach,19,17,60,0,36,24,1,18,0,1,0,2,ChargePoint Network
+92648,Huntington Beach,24,23,83,0,76,7,4,20,4,1,3,5,ChargePoint Network
+92649,Huntington Beach,2,2,8,0,5,3,1,2,1,0,0,1,Electrify America
+92651,Laguna Beach,11,10,27,0,27,0,0,9,0,3,0,1,ChargePoint Network
+92653,Laguna Hills,11,10,81,19,19,43,4,7,2,3,1,1,ChargePoint Network
+92653,Laguna Woods,1,1,4,0,4,0,0,1,0,0,0,0,LOOP
+92656,Aliso Viejo,20,18,49,0,47,2,1,18,1,1,1,1,ChargePoint Network
+92656,Laguna Hills,1,0,2,0,2,0,0,1,0,0,0,0,Non-Networked
+92657,Newport Beach,9,8,13,0,12,1,1,7,1,1,1,0,ChargePoint Network
+92657,Newport Coast,1,1,1,0,0,1,1,0,1,0,1,0,eVgo Network
+92660,Newport Beach,97,95,208,0,176,32,6,88,5,4,3,10,ChargePoint Network
+92663,Newport Beach,12,12,24,0,24,0,0,11,0,1,0,0,ChargePoint Network
+92673,San Clemente,6,6,34,0,3,31,5,2,4,2,3,0,ChargePoint Network
+92675,Rancho Mission Viejo,6,6,8,0,8,0,0,6,0,0,0,6,ChargePoint Network
+92675,San Juan Capistrano,6,6,35,0,8,27,3,3,1,2,0,0,Tesla
+92677,Laguna Niguel,14,14,32,0,27,5,2,12,2,1,0,2,ChargePoint Network
+92679,Coto De Caza,1,1,1,0,1,0,0,1,0,0,0,0,Non-Networked
+92683,Westminster,22,22,117,0,56,61,6,16,5,5,2,6,ChargePoint Network
+92688,Rancho Santa Margarita,3,3,25,0,8,17,2,2,2,1,0,1,Electrify America
+92691,Mission Viejo,8,8,68,0,22,46,5,3,3,5,1,2,Tesla
+92692,Mission Viejo,38,38,86,0,78,8,2,34,1,3,0,27,ChargePoint Network
+92694,Ladera Ranch,8,8,22,0,14,8,1,7,1,1,0,1,ChargePoint Network
+92694,Mission Viejo,10,10,20,0,20,0,0,10,0,0,0,7,ChargePoint Network
+92694,Rancho Mission Viejo,7,7,11,0,11,0,0,7,0,0,0,0,ChargePoint Network
+92697,Irvine,3,3,6,0,6,0,0,3,0,0,0,0,ChargePoint Network
+92701,Santa Ana,38,37,139,0,59,80,9,30,7,2,5,13,ChargePoint Network
+92703,Santa Ana,5,5,8,0,6,2,2,3,2,0,2,0,ChargePoint Network
+92704,Santa Ana,7,7,26,0,6,20,5,4,5,1,2,2,Electrify America
+92705,Santa Ana,27,27,275,0,236,39,5,23,3,2,3,9,ChargePoint Network
+92706,Santa Ana,10,10,16,0,16,0,0,10,0,3,0,3,ChargePoint Network
+92707,Santa Ana,14,13,48,0,48,0,0,14,0,1,0,3,ChargePoint Network
+92708,Fountain Valley,18,18,69,0,29,40,4,14,2,3,1,0,ChargePoint Network
+92780,Tustin,42,42,145,0,66,79,7,35,4,15,4,15,ChargePoint Network
+92782,Tustin,13,11,55,0,14,41,5,9,2,4,1,1,Non-Networked
+92801,Anaheim,21,21,105,0,41,64,10,11,8,7,2,16,ChargePoint Network
+92802,Anaheim,150,150,346,1,345,0,0,149,0,2,0,3,ChargePoint Network
+92804,Anaheim,6,6,39,0,39,0,0,6,0,0,0,1,LOOP
+92805,Anaheim,45,42,143,0,93,50,6,39,4,7,2,23,ChargePoint Network
+92806,Anaheim,20,20,99,0,73,26,4,16,3,1,2,3,ChargePoint Network
+92807,Anaheim,12,12,37,0,10,27,6,6,5,1,5,3,ChargePoint Network
+92808,Anaheim,2,2,21,0,1,20,1,1,0,1,0,0,Tesla
+92821,Brea,23,19,200,0,146,54,8,14,6,8,0,7,ChargePoint Network
+92823,Brea,2,1,6,0,6,0,0,2,0,0,0,0,Non-Networked
+92831,Fullerton,63,61,117,0,113,4,3,60,3,1,3,7,ChargePoint Network
+92832,Fullerton,51,50,128,0,99,29,3,48,1,2,1,1,ChargePoint Network
+92833,Fullerton,12,11,28,0,24,4,1,10,1,1,0,0,ChargePoint Network
+92835,Fullerton,7,7,10,0,10,0,0,7,0,0,0,0,ChargePoint Network
+92840,Anaheim,8,8,16,0,16,0,0,8,0,8,0,8,ChargePoint Network
+92840,Garden Grove,6,6,50,0,14,36,2,4,1,2,0,0,ChargePoint Network
+92843,Garden Grove,1,1,2,0,2,0,0,1,0,0,0,0,ChargePoint Network
+92844,Garden Grove,1,1,2,0,0,2,1,0,1,0,0,1,RED_E
+92845,Garden Grove,1,1,16,0,0,16,1,0,0,1,0,1,Tesla
+92865,Orange,1,1,2,0,0,2,1,0,1,0,0,1,FORD_CHARGE
+92866,Orange,49,49,81,0,81,0,0,48,0,2,0,2,ChargePoint Network
+92867,Orange,16,15,37,0,29,8,2,14,2,1,0,5,ChargePoint Network
+92867,Vista,2,2,8,0,0,8,2,0,2,2,0,2,CHARGENET
+92868,Orange,79,78,196,0,174,22,7,73,7,1,5,17,ChargePoint Network
+92869,Orange,2,2,4,0,4,0,0,2,0,0,0,0,ChargePoint Network
+92870,Placentia,7,6,41,0,40,1,1,6,1,0,1,3,ChargePoint Network
+92886,Yorba Linda,16,16,52,0,30,22,4,13,2,2,2,1,ChargePoint Network
+92887,Yorba Linda,5,4,18,0,15,3,1,3,1,2,0,1,Tesla Destination

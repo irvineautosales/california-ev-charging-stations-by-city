@@ -1,0 +1,450 @@
+{
+ "base": "california-ev-charging-by-city-2026-11",
+ "extra_base": "orange-county-ev-charging-by-zip-2026-11",
+ "rows": 874,
+ "rows_extra": 91,
+ "cols": [
+  "city",
+  "county",
+  "stations",
+  "public_stations",
+  "total_ports",
+  "level1_ports",
+  "level2_ports",
+  "dc_fast_ports",
+  "stations_with_dc_fast",
+  "stations_j1772",
+  "stations_ccs1",
+  "stations_nacs_tesla",
+  "stations_chademo",
+  "opened_2025_or_later",
+  "top_network"
+ ],
+ "cols_extra": [
+  "zip",
+  "city",
+  "stations",
+  "public_stations",
+  "total_ports",
+  "level1_ports",
+  "level2_ports",
+  "dc_fast_ports",
+  "stations_with_dc_fast",
+  "stations_j1772",
+  "stations_ccs1",
+  "stations_nacs_tesla",
+  "stations_chademo",
+  "opened_2025_or_later",
+  "top_network"
+ ],
+ "facts": [
+  "AFDC lists 21,864 available public and private EV charging stations in California with 80,722 charging ports (59,723 Level 2, 20,281 DC fast, 718 Level 1); 76 more are planned and 341 temporarily unavailable.",
+  "Level 2 is 74.0% of all ports; DC fast is 25.1%.",
+  "Of 2,867 California stations with DC fast charging, 2,146 (74.9%) offer CCS1 and 1,141 (39.8%) offer the Tesla/NACS plug.",
+  "Orange County has 2,232 stations and 6,459 ports (1,518 DC fast) - 8.0% of the state's ports.",
+  "Irvine alone has 807 stations and 1,893 ports (159 DC fast), ranking #5 among California cities by total ports.",
+  "5,492 of the available stations (25.1%) list an open date in 2025 or later.",
+  "OC cities with the most DC fast ports: Anaheim (187), Irvine (159), Santa Ana (141), Tustin (120), Costa Mesa (115)."
+ ],
+ "key": [
+  [
+   "Stations (CA)",
+   "21,864"
+  ],
+  [
+   "Charging ports",
+   "80,722"
+  ],
+  [
+   "DC fast ports",
+   "20,281"
+  ],
+  [
+   "OC ports",
+   "6,459"
+  ]
+ ],
+ "preview_title": "Preview: Orange County cities by charging ports",
+ "preview": {
+  "cols": [
+   "city",
+   "stations",
+   "level2_ports",
+   "dc_fast_ports",
+   "stations_ccs1",
+   "stations_nacs_tesla",
+   "top_network"
+  ],
+  "rows": [
+   [
+    "Irvine",
+    807,
+    1734,
+    159,
+    21,
+    14,
+    "ChargePoint Network"
+   ],
+   [
+    "Anaheim",
+    264,
+    618,
+    187,
+    20,
+    27,
+    "ChargePoint Network"
+   ],
+   [
+    "Santa Ana",
+    101,
+    371,
+    141,
+    17,
+    9,
+    "ChargePoint Network"
+   ],
+   [
+    "Costa Mesa",
+    112,
+    237,
+    115,
+    11,
+    12,
+    "ChargePoint Network"
+   ],
+   [
+    "Orange",
+    147,
+    288,
+    32,
+    10,
+    4,
+    "ChargePoint Network"
+   ],
+   [
+    "Fullerton",
+    133,
+    246,
+    37,
+    5,
+    4,
+    "ChargePoint Network"
+   ],
+   [
+    "Newport Beach",
+    120,
+    219,
+    33,
+    6,
+    6,
+    "ChargePoint Network"
+   ],
+   [
+    "Brea",
+    25,
+    152,
+    54,
+    6,
+    8,
+    "ChargePoint Network"
+   ],
+   [
+    "Tustin",
+    55,
+    80,
+    120,
+    6,
+    19,
+    "ChargePoint Network"
+   ],
+   [
+    "Huntington Beach",
+    48,
+    133,
+    44,
+    7,
+    2,
+    "ChargePoint Network"
+   ],
+   [
+    "Mission Viejo",
+    56,
+    120,
+    54,
+    4,
+    8,
+    "ChargePoint Network"
+   ],
+   [
+    "Cypress",
+    60,
+    96,
+    28,
+    3,
+    1,
+    "ChargePoint Network"
+   ],
+   [
+    "Lake Forest",
+    33,
+    79,
+    44,
+    3,
+    5,
+    "ChargePoint Network"
+   ],
+   [
+    "Buena Park",
+    21,
+    33,
+    85,
+    9,
+    5,
+    "ChargePoint Network"
+   ],
+   [
+    "Westminster",
+    22,
+    56,
+    61,
+    5,
+    5,
+    "ChargePoint Network"
+   ],
+   [
+    "Laguna Hills",
+    12,
+    21,
+    43,
+    2,
+    3,
+    "ChargePoint Network"
+   ],
+   [
+    "Garden Grove",
+    9,
+    16,
+    54,
+    2,
+    3,
+    "ChargePoint Network"
+   ],
+   [
+    "Yorba Linda",
+    21,
+    45,
+    25,
+    3,
+    4,
+    "ChargePoint Network"
+   ],
+   [
+    "Fountain Valley",
+    18,
+    29,
+    40,
+    2,
+    3,
+    "ChargePoint Network"
+   ],
+   [
+    "Aliso Viejo",
+    20,
+    47,
+    2,
+    1,
+    1,
+    "ChargePoint Network"
+   ],
+   [
+    "Seal Beach",
+    16,
+    33,
+    12,
+    3,
+    1,
+    "ChargePoint Network"
+   ],
+   [
+    "Placentia",
+    7,
+    40,
+    1,
+    1,
+    0,
+    "ChargePoint Network"
+   ],
+   [
+    "San Juan Capistrano",
+    6,
+    8,
+    27,
+    1,
+    2,
+    "Tesla"
+   ],
+   [
+    "San Clemente",
+    6,
+    3,
+    31,
+    4,
+    2,
+    "ChargePoint Network"
+   ],
+   [
+    "Laguna Niguel",
+    14,
+    27,
+    5,
+    2,
+    1,
+    "ChargePoint Network"
+   ],
+   [
+    "Stanton",
+    9,
+    6,
+    25,
+    4,
+    1,
+    "ChargePoint Network"
+   ],
+   [
+    "Foothill Ranch",
+    4,
+    27,
+    3,
+    1,
+    1,
+    "Electrify America"
+   ],
+   [
+    "Los Alamitos",
+    10,
+    24,
+    4,
+    1,
+    0,
+    "ChargePoint Network"
+   ],
+   [
+    "Laguna Beach",
+    11,
+    27,
+    0,
+    0,
+    3,
+    "ChargePoint Network"
+   ],
+   [
+    "Dana Point",
+    13,
+    26,
+    0,
+    0,
+    12,
+    "ChargePoint Network"
+   ],
+   [
+    "Rancho Santa Margarita",
+    3,
+    8,
+    17,
+    2,
+    1,
+    "Electrify America"
+   ],
+   [
+    "Ladera Ranch",
+    8,
+    14,
+    8,
+    1,
+    1,
+    "ChargePoint Network"
+   ],
+   [
+    "La Habra",
+    12,
+    17,
+    4,
+    3,
+    0,
+    "ChargePoint Network"
+   ],
+   [
+    "Laguna Woods",
+    9,
+    18,
+    2,
+    2,
+    1,
+    "ChargePoint Network"
+   ],
+   [
+    "Rancho Mission Viejo",
+    13,
+    19,
+    0,
+    0,
+    0,
+    "ChargePoint Network"
+   ],
+   [
+    "Capistrano Beach",
+    1,
+    0,
+    12,
+    1,
+    0,
+    "Electrify America"
+   ],
+   [
+    "Vista",
+    2,
+    0,
+    8,
+    2,
+    2,
+    "CHARGENET"
+   ],
+   [
+    "Corona Del Mar",
+    1,
+    2,
+    0,
+    0,
+    1,
+    "Tesla Destination"
+   ],
+   [
+    "Coto De Caza",
+    1,
+    1,
+    0,
+    0,
+    0,
+    "Non-Networked"
+   ],
+   [
+    "Newport Coast",
+    1,
+    0,
+    1,
+    1,
+    0,
+    "eVgo Network"
+   ],
+   [
+    "Oceanside",
+    1,
+    1,
+    0,
+    0,
+    0,
+    "ChargePoint Network"
+   ]
+  ]
+ }
+}
