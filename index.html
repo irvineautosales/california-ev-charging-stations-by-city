@@ -1,0 +1,192 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>California EV charging stations by city and Orange County ZIP code (AFDC, November 2026)</title><meta name="description" content="How many EV charging stations and ports every California city has, split into Level 1, Level 2 and DC fast, with the connector types offered (J1772, CCS1, ">
+<style>body{font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:860px;margin:0 auto;padding:24px 16px;color:#1f2328;background:#fff}
+a{color:#c2410c}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:14px}th,td{border:1px solid #d0d7de;padding:4px 8px;text-align:left}
+code{background:#f6f8fa;padding:1px 4px;border-radius:4px}pre{background:#f6f8fa;padding:12px;overflow-x:auto}.dl{background:#fff7ed;border:1px solid #fed7aa;border-radius:8px;padding:8px 16px}
+footer{margin-top:40px;font-size:14px;color:#57606a}</style></head><body>
+<div class="dl"><strong>Download:</strong><ul><li><a href="california-ev-charging-by-city-2026-11.csv" download>california-ev-charging-by-city-2026-11.csv</a> (55 KB)</li><li><a href="california-ev-charging-by-city-2026-11.json" download>california-ev-charging-by-city-2026-11.json</a> (294 KB)</li><li><a href="orange-county-ev-charging-by-zip-2026-11.csv" download>orange-county-ev-charging-by-zip-2026-11.csv</a> (6 KB)</li><li><a href="orange-county-ev-charging-by-zip-2026-11.json" download>orange-county-ev-charging-by-zip-2026-11.json</a> (31 KB)</li></ul><a href="https://github.com/irvineautosales/california-ev-charging-stations-by-city">Source and rebuild script on GitHub</a></div>
+<h1>California EV charging stations by city and Orange County ZIP code (AFDC, November 2026)</h1>
+<p>How many EV charging stations and ports every California city has, split into Level 1, Level 2 and DC fast, with the connector types offered (J1772, CCS1, Tesla/NACS, CHAdeMO) and the main network - plus a ZIP-code table for Orange County. Built from the U.S. Department of Energy Alternative Fuels Data Center station list.</p>
+<ul>
+<li><strong>Dataset page:</strong> <a href="https://www.irvineautosales.com/tools/california-ev-charging-stations-by-city/">https://www.irvineautosales.com/tools/california-ev-charging-stations-by-city/</a></li>
+<li><strong>Publisher:</strong> Irvine Used Cars (irvineautosales.com), Irvine, California</li>
+<li><strong>Source:</strong> U.S. Department of Energy, Alternative Fuels Data Center (AFDC) Station Locator - <a href="https://afdc.energy.gov/stations/">https://afdc.energy.gov/stations/</a></li>
+<li><strong>Source data as of / retrieved:</strong> AFDC station list downloaded 2026-11-28 / retrieved 2026-11-28</li>
+<li><strong>Coverage:</strong> All available EV charging stations in California (public and private); ZIP table for Orange County</li>
+<li><strong>License of this processed dataset:</strong> CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) - please credit "Irvine Used Cars, irvineautosales.com" and link to the dataset page.</li>
+<li><strong>License of the source:</strong> U.S. federal government data (DOE/AFDC), publicly available; cite the AFDC Station Locator</li>
+</ul>
+<h2>Files</h2>
+<ul>
+<li><code>california-ev-charging-by-city-2026-11.csv</code> - 874 rows, 57 KB</li>
+<li><code>california-ev-charging-by-city-2026-11.json</code> - 874 rows, 301 KB</li>
+<li><code>orange-county-ev-charging-by-zip-2026-11.csv</code> - 91 rows, 6 KB</li>
+<li><code>orange-county-ev-charging-by-zip-2026-11.json</code> - 91 rows, 32 KB</li>
+<li><code>build_dataset.py</code> + <code>common.py</code> - the scripts that download the official source files and rebuilds everything (Python 3, standard library only).</li>
+</ul>
+<h2>Data dictionary</h2>
+<h3><code>california-ev-charging-by-city-2026-11.csv</code> / <code>.json</code></h3>
+<table>
+<thead>
+<tr>
+<th>Column</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>city</code></td>
+<td>City as written in the AFDC station address (title case).</td>
+</tr>
+<tr>
+<td><code>county</code></td>
+<td>California county, assigned from the station ZIP code (U.S. Census 2020 ZCTA-county file, largest land share). Blank if the ZIP could not be matched.</td>
+</tr>
+<tr>
+<td><code>stations</code></td>
+<td>Number of available EV charging stations (AFDC status "E"), public and private.</td>
+</tr>
+<tr>
+<td><code>public_stations</code></td>
+<td>Stations with public access.</td>
+</tr>
+<tr>
+<td><code>total_ports</code></td>
+<td>Level 1 + Level 2 + DC fast charging ports (EVSE ports).</td>
+</tr>
+<tr>
+<td><code>level1_ports</code></td>
+<td>Level 1 (120 V) ports.</td>
+</tr>
+<tr>
+<td><code>level2_ports</code></td>
+<td>Level 2 (208-240 V AC) ports.</td>
+</tr>
+<tr>
+<td><code>dc_fast_ports</code></td>
+<td>DC fast charging ports.</td>
+</tr>
+<tr>
+<td><code>stations_with_dc_fast</code></td>
+<td>Stations that have at least one DC fast port.</td>
+</tr>
+<tr>
+<td><code>stations_j1772</code></td>
+<td>Stations offering the J1772 (Level 2) connector.</td>
+</tr>
+<tr>
+<td><code>stations_ccs1</code></td>
+<td>Stations offering the CCS1 (J1772 Combo) DC connector.</td>
+</tr>
+<tr>
+<td><code>stations_nacs_tesla</code></td>
+<td>Stations offering the Tesla / NACS (J3400) connector.</td>
+</tr>
+<tr>
+<td><code>stations_chademo</code></td>
+<td>Stations offering the CHAdeMO DC connector.</td>
+</tr>
+<tr>
+<td><code>opened_2025_or_later</code></td>
+<td>Stations whose AFDC open date is January 1, 2025 or later.</td>
+</tr>
+<tr>
+<td><code>top_network</code></td>
+<td>Charging network with the most stations in that city/ZIP (e.g. ChargePoint Network, Tesla, Non-Networked).</td>
+</tr>
+</tbody>
+</table>
+<h3><code>orange-county-ev-charging-by-zip-2026-11.csv</code> / <code>.json</code></h3>
+<table>
+<thead>
+<tr>
+<th>Column</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>zip</code></td>
+<td>5-digit ZIP code of the station address.</td>
+</tr>
+<tr>
+<td><code>city</code></td>
+<td>City as written in the AFDC station address (title case).</td>
+</tr>
+<tr>
+<td><code>stations</code></td>
+<td>Number of available EV charging stations (AFDC status "E"), public and private.</td>
+</tr>
+<tr>
+<td><code>public_stations</code></td>
+<td>Stations with public access.</td>
+</tr>
+<tr>
+<td><code>total_ports</code></td>
+<td>Level 1 + Level 2 + DC fast charging ports (EVSE ports).</td>
+</tr>
+<tr>
+<td><code>level1_ports</code></td>
+<td>Level 1 (120 V) ports.</td>
+</tr>
+<tr>
+<td><code>level2_ports</code></td>
+<td>Level 2 (208-240 V AC) ports.</td>
+</tr>
+<tr>
+<td><code>dc_fast_ports</code></td>
+<td>DC fast charging ports.</td>
+</tr>
+<tr>
+<td><code>stations_with_dc_fast</code></td>
+<td>Stations that have at least one DC fast port.</td>
+</tr>
+<tr>
+<td><code>stations_j1772</code></td>
+<td>Stations offering the J1772 (Level 2) connector.</td>
+</tr>
+<tr>
+<td><code>stations_ccs1</code></td>
+<td>Stations offering the CCS1 (J1772 Combo) DC connector.</td>
+</tr>
+<tr>
+<td><code>stations_nacs_tesla</code></td>
+<td>Stations offering the Tesla / NACS (J3400) connector.</td>
+</tr>
+<tr>
+<td><code>stations_chademo</code></td>
+<td>Stations offering the CHAdeMO DC connector.</td>
+</tr>
+<tr>
+<td><code>opened_2025_or_later</code></td>
+<td>Stations whose AFDC open date is January 1, 2025 or later.</td>
+</tr>
+<tr>
+<td><code>top_network</code></td>
+<td>Charging network with the most stations in that city/ZIP (e.g. ChargePoint Network, Tesla, Non-Networked).</td>
+</tr>
+</tbody>
+</table>
+<h2>Method and caveats</h2>
+<ul>
+<li>Only stations AFDC marks as available (status E). Planned (P) and temporarily unavailable (T) stations are excluded.</li>
+<li>Includes private stations (fleet/workplace); use public_stations for what a driver can use.</li>
+<li>Connector columns count stations that offer the connector, not individual ports; a station can offer several connectors.</li>
+<li>City names are as written in station addresses; a few neighborhoods appear as their own city (e.g. mailing-address names).</li>
+<li>County comes from the ZIP code via the U.S. Census ZCTA-county relationship file; ZIPs that span counties go to the county with the largest land share.</li>
+</ul>
+<h2>Key findings (computed from this release)</h2>
+<ol>
+<li>AFDC lists 21,864 available public and private EV charging stations in California with 80,722 charging ports (59,723 Level 2, 20,281 DC fast, 718 Level 1); 76 more are planned and 341 temporarily unavailable.</li>
+<li>Level 2 is 74.0% of all ports; DC fast is 25.1%.</li>
+<li>Of 2,867 California stations with DC fast charging, 2,146 (74.9%) offer CCS1 and 1,141 (39.8%) offer the Tesla/NACS plug.</li>
+<li>Orange County has 2,232 stations and 6,459 ports (1,518 DC fast) - 8.0% of the state's ports.</li>
+<li>Irvine alone has 807 stations and 1,893 ports (159 DC fast), ranking #5 among California cities by total ports.</li>
+<li>5,492 of the available stations (25.1%) list an open date in 2025 or later.</li>
+<li>OC cities with the most DC fast ports: Anaheim (187), Irvine (159), Santa Ana (141), Tustin (120), Costa Mesa (115).</li>
+</ol>
+<h2>How to cite</h2>
+<p>Irvine Used Cars (2026). <em>California EV charging stations by city and Orange County ZIP code (AFDC, November 2026)</em> (release 2026-11-28). Based on U.S. Department of Energy, Alternative Fuels Data Center (AFDC) Station Locator. <a href="https://www.irvineautosales.com/tools/california-ev-charging-stations-by-city/">https://www.irvineautosales.com/tools/california-ev-charging-stations-by-city/</a></p>
+<p>This dataset is provided as-is for information; it is not legal, tax or safety advice. Always confirm with the official source.</p>
+<footer>Published by Irvine Used Cars, Irvine, California. Data is provided as is; not legal, tax or financial advice.</footer>
+</body></html>
